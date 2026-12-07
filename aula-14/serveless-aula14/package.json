@@ -1,0 +1,9 @@
+{
+    "name": "serverless-aula14",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "start": "node rodar-local.js",
+        "medir": "node medir-latencia.js"
+    }
+}
